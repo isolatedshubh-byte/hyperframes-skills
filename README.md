@@ -4,10 +4,10 @@ All 21 HyperFrames skills (version 0.8.61, by HeyGen, Apache 2.0) in one place, 
 
 ## Install on a new computer
 
-Needs `gh` signed in to this GitHub account (the repo is private).
+Needs `git` (and Node.js to render videos).
 
 ```bash
-gh repo clone isolatedshubh-byte/hyperframes-skills /tmp/hf-skills
+git clone https://github.com/isolatedshubh-byte/hyperframes-skills /tmp/hf-skills
 mkdir -p ~/.agents/skills ~/.claude/skills
 cp -R /tmp/hf-skills/skills/* ~/.agents/skills/   # Codex
 cp -R /tmp/hf-skills/skills/* ~/.claude/skills/   # Claude Code
